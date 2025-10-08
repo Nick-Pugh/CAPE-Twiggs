@@ -2,6 +2,7 @@
 #include <WiFiManager.h>
 #include "config.h"
 // #include <assert.h>
+// This is a test GIT changeit 
 
 /**
  * Send and receive LoRa-modulation packets with a sequence number, showing RSSI
