@@ -2,8 +2,10 @@
 
 // visit io.adafruit.com if you need to create an account,
 // or if you need your Adafruit IO key.
-#define IO_USERNAME "nickpugh"
-#define IO_KEY "aio_evxk367AA2gDw1rR2MHNGUWYEv7k"
+//#define IO_USERNAME "nickpugh"
+//#define IO_KEY "aio_evxk367AA2gDw1rR2MHNGUWYEv7k"
+#define IO_USERNAME  "nickpugh"
+#define IO_KEY       "aio_Plqx90A2GPMEuhthTr4T4QJ4c1hf"
 // adafruit.io email k5qxj@amsat.com
 // p w Joann1234
 

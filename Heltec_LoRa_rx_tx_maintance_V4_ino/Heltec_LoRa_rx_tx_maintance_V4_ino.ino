@@ -2,7 +2,6 @@
 #include <WiFiManager.h>
 #include "config.h"
 // #include <assert.h>
-// This is a test GIT changeit 
 
 /**
  * Send and receive LoRa-modulation packets with a sequence number, showing RSSI
@@ -131,7 +130,7 @@ void setup() {
   int connCounter = 0;
   while (io.status() < AIO_CONNECTED) {
     Serial.print(".");
-    if (connCounter > 45 * 2) {
+    if (connCounter > 45 * 6) {
       Serial.println("Failed to connect to Adafruit server");
       ESP.restart();
     }
